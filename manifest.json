@@ -1,0 +1,18 @@
+{
+    "name": "CU-Academic Pro",
+    "short_name": "CU Academic",
+    "description": "Academic Calendar for University of Chittagong — EEE 6th Semester",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#0A1628",
+    "theme_color": "#0A1628",
+    "icons": [
+        {
+            "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230A1628'/><text x='50' y='38' text-anchor='middle' fill='%233B82F6' font-size='28' font-family='sans-serif' font-weight='700'>CU</text><text x='50' y='70' text-anchor='middle' fill='%2360A5FA' font-size='16' font-family='sans-serif'>PRO</text></svg>",
+            "sizes": "512x512",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        }
+    ]
+}

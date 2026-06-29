@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
+    <meta name="theme-color" content="#0A1628">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="description" content="CU-Academic Pro — Academic Calendar for University of Chittagong, EEE 6th Semester. Schedules, class tests, attendance tracking.">
+    <title>CU-Academic Pro</title>
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+</head>
+<body>
+
+    <!-- App Shell -->
+    <div id="app">
+
+        <!-- ═══ TODAY VIEW ═══ -->
+        <div id="view-today" class="view active"></div>
+
+        <!-- ═══ MONTH VIEW ═══ -->
+        <div id="view-month" class="view"></div>
+
+        <!-- ═══ CT TRACKER VIEW ═══ -->
+        <div id="view-ct" class="view"></div>
+
+        <!-- ═══ SETTINGS VIEW ═══ -->
+        <div id="view-settings" class="view"></div>
+
+        <!-- ═══ DETAIL MODAL ═══ -->
+        <div class="detail-modal-overlay" id="detail-modal-overlay">
+            <div class="detail-modal" id="detail-modal-content"></div>
+        </div>
+
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+        <button class="nav-item active" data-tab="today" aria-label="Today">
+            <span class="nav-icon">📅</span>
+            <span>Today</span>
+        </button>
+        <button class="nav-item" data-tab="month" aria-label="Calendar">
+            <span class="nav-icon">🗓️</span>
+            <span>Calendar</span>
+        </button>
+        <button class="nav-item" data-tab="ct" aria-label="CT Tracker">
+            <span class="nav-icon">📝</span>
+            <span>CTs</span>
+        </button>
+        <button class="nav-item" data-tab="settings" aria-label="Settings">
+            <span class="nav-icon">⚙️</span>
+            <span>Settings</span>
+        </button>
+    </nav>
+
+    <!-- App Script (ES Module) -->
+    <script type="module" src="js/app.js"></script>
+
+</body>
+</html>
